@@ -5,7 +5,7 @@ This repository introduces two complementary studies of **Gaia DR4 astrometric s
 Both studies compare Gaia DR3, uncorrected Gaia DR4, and bias-corrected DR4 parallaxes, denoted as **DR4-corr**. The corrected parallax is defined as
 
 $$
-\varpi_{\mathrm{DR4\text{-}corr}} = \varpi_{\mathrm{DR4}} - \texttt{tentative_parallax_bias}.
+\varpi_{\mathrm{DR4\text{-}corr}} = \varpi_{\mathrm{DR4}} - \texttt{tentative\_parallax\_bias}.
 $$
 
 The central question is whether improved astrometric precision is accompanied by improved absolute accuracy, and how consistently the catalog-provided correction performs across different reference samples.
